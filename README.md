@@ -1,8 +1,9 @@
 # DECEMBER-2025-MAINTENANCE-ANALYSIS-DASHBOARD
 ### Maintenance Dashboard
-📌 Introduction
 
-###This Maintenance Dashboard shows how maintenance activities are managed in a transport/workshop environment.
+Introduction
+
+### This Maintenance Dashboard shows how maintenance activities are managed in a transport/workshop environment.
 
 It helps to understand:
 
@@ -66,7 +67,7 @@ Understand workforce capacity
 
 Plan maintenance and transport operations properly
 
-###Tools Used
+### Tools Used
 
 Power BI / Excel / Python (Edit based on what you used)
 
